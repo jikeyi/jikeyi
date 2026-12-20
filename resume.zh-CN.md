@@ -15,7 +15,7 @@
 ## 技术能力
 
 - **Java 与分布式系统**　精通 Java 并发编程、JVM 调优及常见设计模式，熟练掌握微服务拆分和领域建模。可独立设计并落地分布式事务、幂等、限流、熔断降级和数据一致性方案，具备复杂线上问题排查经验。
-- **框架与中间件**　熟练使用 Spring Boot、Spring Cloud、MyBatis、Redis、Kafka、RabbitMQ 和 Elasticsearch。
+- **框架与中间件**　熟练使用 Spring Boot、Spring Cloud、MyBatis、Redis、MongoDB、Kafka、RabbitMQ 和 Elasticsearch。
 - **数据库**　熟练使用 MySQL，熟悉 Oracle、TiDB、GaussDB，了解 MongoDB。擅长 SQL 优化与慢 SQL 治理。
 - **区块链**　了解区块链底层原理、EVM 兼容网络、智能合约交互、钱包集成及链上交易。
 - **AI 辅助开发**　熟练使用 Codex、Claude Code、Cursor 等工具，覆盖从需求分析到代码审查的开发流程。
