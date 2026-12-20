@@ -14,13 +14,14 @@ I build Java backend services for commerce and payments. Over eight years, I’v
 
 ## Featured project · [Crypto Payment Gateway](https://github.com/jikeyi/crypto-payment-gateway)
 
-**When can a store mark an order as paid?** This testnet project follows payments from broadcast to confirmed receipt on TRON Shasta and Ethereum Sepolia.
+**When can a store mark an order as paid?** This testnet checkout takes an order from creation through confirmed payment to simulated fulfillment on TRON Shasta and Ethereum Sepolia.
 
 - **Payment monitoring** — Verify the recipient, token contract and amount in TRC20 events. Check receipts for finalized native ETH transfers.
-- **Idempotency and recovery** — Commit block data and scan progress together. Resume at the first uncommitted block after an outage and distinguish multiple events in one transaction.
+- **Idempotency and recovery** — Commit payment confirmation, scan progress and an outbox event in one MySQL transaction. Resume at the first uncommitted block after an outage.
+- **Delivery and caching** — Replay Kafka events without fulfilling an order twice. Cache completed orders in Redis and fall back to MySQL when the cache is unavailable.
 - **HD wallet management** — Derive Shasta test addresses, register them in MySQL and refresh the local watch list after commit.
 
-[Browse the code](https://github.com/jikeyi/crypto-payment-gateway/tree/main/src/main/java/com/jjj/telegramtest/service) · [中文项目说明](https://github.com/jikeyi/crypto-payment-gateway/blob/main/README.zh-CN.md)
+[Try the payment API](https://github.com/jikeyi/crypto-payment-gateway#payment-api) · [Browse the code](https://github.com/jikeyi/crypto-payment-gateway/tree/main/src/main/java/com/jjj/telegramtest/service/payment) · [中文项目说明](https://github.com/jikeyi/crypto-payment-gateway/blob/main/README.zh-CN.md)
 
 ## Selected work
 
