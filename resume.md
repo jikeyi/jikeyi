@@ -35,7 +35,7 @@ I’m particularly interested in blockchain and Web3. I enjoy learning new techn
 
 **Stack** · Spring Boot, Spring Cloud, Nacos, Sentinel, MySQL, Redis, Kafka, Flink, Spark, Hive, Milvus, Elasticsearch
 
-China Construction Bank built this marketplace for its corporate partners. Employers issue shopping vouchers, and employees use them to shop or redeem benefits. The platform handles supplier onboarding, catalog management, orders, advertising and commission settlement. Personalized recommendations mix organic results with sponsored products to encourage voucher use and increase revenue.
+A major bank built this marketplace for its corporate partners. Employers issue shopping vouchers, and employees use them to shop or redeem benefits. The platform handles supplier onboarding, catalog management, orders, advertising and commission settlement. Personalized recommendations mix organic results with sponsored products to encourage voucher use and increase revenue.
 
 **Scale** · The marketplace serves over 1.5 million users at partner companies and offers more than 100,000 products. Daily orders average over 100,000, with peaks above 300,000.
 
@@ -67,7 +67,7 @@ This personal prototype lets users interact with a Telegram bot for cryptocurren
 
 [Case study · Preserving multiple TRC20 transfers when replaying a block](./notes/tron-transfers.md)
 
-### 3. China Construction Bank corporate mobility platform
+### 3. Corporate mobility platform for a major bank
 
 **Stack** · Spring Boot, Spring Cloud, MyBatis, MySQL, Redis, Elasticsearch, RabbitMQ, WebSocket
 

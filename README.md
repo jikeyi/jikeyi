@@ -2,7 +2,25 @@
 
 [English résumé](./resume.md) · [中文简历](./resume.zh-CN.md)
 
-I have eight years of Java backend experience. I led the architecture and core development of China Construction Bank’s employee benefits marketplace and corporate mobility platform from the ground up. My work focuses on high-concurrency services, distributed transactions and data consistency.
+I build Java backend services for commerce and payments. Over eight years, I’ve worked on problems ranging from voucher settlement to reconciling out-of-order trip events. I led architecture and core development for an employee benefits marketplace and a corporate mobility platform for a major bank.
+
+![Java 21](https://img.shields.io/badge/Java-21-204763?logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-386B31?logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005E87?logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-A92F28?logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-23272D?logo=apachekafka&logoColor=white)
+![Ethereum](https://img.shields.io/badge/Ethereum-475597?logo=ethereum&logoColor=white)
+![TRON](https://img.shields.io/badge/TRON-B51724)
+
+## Featured project · [Crypto Payment Gateway](https://github.com/jikeyi/crypto-payment-gateway)
+
+**When can a store mark an order as paid?** This testnet project follows payments from broadcast to confirmed receipt on TRON Shasta and Ethereum Sepolia.
+
+- **Payment monitoring** — Verify the recipient, token contract and amount in TRC20 events. Check receipts for finalized native ETH transfers.
+- **Idempotency and recovery** — Commit block data and scan progress together. Resume at the first uncommitted block after an outage and distinguish multiple events in one transaction.
+- **HD wallet management** — Derive Shasta test addresses, register them in MySQL and refresh the local watch list after commit.
+
+[Browse the code](https://github.com/jikeyi/crypto-payment-gateway/tree/main/src/main/java/com/jjj/telegramtest/service) · [中文项目说明](https://github.com/jikeyi/crypto-payment-gateway/blob/main/README.zh-CN.md)
 
 ## Selected work
 
