@@ -15,7 +15,7 @@ I’m particularly interested in blockchain and Web3. I enjoy learning new techn
 ## Technical skills
 
 - **Java and distributed systems** — Java concurrency, JVM tuning, design patterns, microservice decomposition and domain modeling. I design and implement distributed transactions, idempotency, rate limits, circuit breakers, graceful degradation and data consistency controls. I also investigate complex production incidents.
-- **Frameworks and middleware** — Spring Boot, Spring Cloud, MyBatis, Redis, Kafka, RabbitMQ and Elasticsearch.
+- **Frameworks and middleware** — Spring Boot, Spring Cloud, MyBatis, Redis, MongoDB, Kafka, RabbitMQ and Elasticsearch.
 - **Databases** — Strong MySQL experience, including SQL optimization and slow query analysis. Familiar with Oracle, TiDB and GaussDB. Basic knowledge of MongoDB.
 - **Blockchain** — Knowledge of blockchain fundamentals, EVM-compatible networks, smart contract interaction, wallet integration and on-chain transactions.
 - **AI-assisted development** — Codex, Claude Code and Cursor, from requirements analysis through code review.
